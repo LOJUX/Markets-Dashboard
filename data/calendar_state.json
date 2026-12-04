@@ -638,6 +638,17 @@
    "period": "Oct. 2026",
    "previous": -0.7,
    "previous_str": "-0.7%",
+   "reaction": {
+    "DE10Y": {
+     "basis": "close",
+     "change": -6.570000000000009,
+     "name": "Germany 10Y",
+     "prev": 3.2914,
+     "prev_date": "2026-12-03",
+     "value": 3.2257,
+     "yield": true
+    }
+   },
    "scale": null,
    "short": "EA retail",
    "source": "TradingView economic calendar",
