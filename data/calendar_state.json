@@ -267,8 +267,8 @@
    "unit": "%"
   },
   "cb_rba:2026-12-08": {
-   "actual": null,
-   "actual_str": "n/a",
+   "actual": 4.85,
+   "actual_str": "4.85%",
    "bank": "rba",
    "category": "Central banks",
    "country": "AU",
@@ -284,12 +284,23 @@
    "period": "Dec. 2026",
    "previous": 4.85,
    "previous_str": "4.85%",
+   "reaction": {
+    "AS51": {
+     "basis": "close",
+     "change": -0.06890981579109612,
+     "name": "ASX 200",
+     "prev": 9142.099609,
+     "prev_date": "2026-12-07",
+     "value": 9135.799805,
+     "yield": false
+    }
+   },
    "scale": null,
    "short": "RBA decision",
    "source": "central_banks.yaml (date) + TradingView (time, consensus, actual)",
    "source_url": "http://www.rba.gov.au/",
-   "surprise": null,
-   "surprise_str": "n/a",
+   "surprise": 0.0,
+   "surprise_str": "0%",
    "time": "2026-12-08T03:30:00+00:00",
    "tv_title": "RBA Interest Rate Decision",
    "unit": "%"
