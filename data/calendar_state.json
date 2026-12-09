@@ -190,8 +190,8 @@
    "country": "EU",
    "country_name": "Euro area",
    "flag": "\ud83c\uddea\ud83c\uddfa",
-   "forecast": null,
-   "forecast_str": "n/a",
+   "forecast": 2.75,
+   "forecast_str": "2.75%",
    "id": "cb_ecb",
    "key": "cb_ecb:2026-12-17",
    "kind": "cb",
@@ -225,7 +225,7 @@
    "kind": "cb",
    "label": "Federal Reserve rate decision",
    "name": "Federal Reserve rate decision",
-   "period": "Dec. 9, 2026",
+   "period": "Dec. 10, 2026",
    "previous": "4.00%",
    "previous_str": "4.00%",
    "scale": null,
@@ -293,6 +293,15 @@
      "prev_date": "2026-12-07",
      "value": 9135.799805,
      "yield": false
+    },
+    "AUDUSD": {
+     "basis": "close",
+     "change": -0.09580478295129202,
+     "name": "AUD/USD",
+     "prev": 0.658631,
+     "prev_date": "2026-12-07",
+     "value": 0.658,
+     "yield": false
     }
    },
    "scale": null,
@@ -306,8 +315,8 @@
    "unit": "%"
   },
   "cb_rbnz:2026-12-09": {
-   "actual": null,
-   "actual_str": "n/a",
+   "actual": 3,
+   "actual_str": "3%",
    "bank": "rbnz",
    "category": "Central banks",
    "country": "NZ",
@@ -321,14 +330,14 @@
    "label": "Reserve Bank of New Zealand rate decision",
    "name": "Reserve Bank of New Zealand rate decision",
    "period": "Dec. 9, 2026",
-   "previous": null,
-   "previous_str": "n/a",
+   "previous": 2.75,
+   "previous_str": "2.75%",
    "scale": null,
    "short": "RBNZ decision",
    "source": "central_banks.yaml (date) + TradingView (time, consensus, actual)",
    "source_url": "http://www.rbnz.govt.nz/",
-   "surprise": null,
-   "surprise_str": "n/a",
+   "surprise": 0.0,
+   "surprise_str": "0%",
    "time": "2026-12-09T01:00:00+00:00",
    "tv_title": "RBNZ Interest Rate Decision",
    "unit": "%"
@@ -386,8 +395,8 @@
    "unit": null
   },
   "cn_cpi:2026-12-09T01:30": {
-   "actual": null,
-   "actual_str": "n/a",
+   "actual": 0.6,
+   "actual_str": "0.6%",
    "category": "Inflation",
    "country": "CN",
    "country_name": "China",
@@ -406,8 +415,8 @@
    "short": "CN CPI",
    "source": "TradingView economic calendar",
    "source_url": "http://www.stats.gov.cn/",
-   "surprise": null,
-   "surprise_str": "n/a",
+   "surprise": 0.0,
+   "surprise_str": "0%",
    "time": "2026-12-09T01:30:00+00:00",
    "tv_title": "Inflation Rate YoY",
    "unit": "%"
