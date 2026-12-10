@@ -118,6 +118,17 @@
    "name": "Bank of Canada rate decision",
    "previous": null,
    "previous_str": "n/a",
+   "reaction": {
+    "USDCAD": {
+     "basis": "close",
+     "change": -0.024560024700359673,
+     "name": "USD/CAD",
+     "prev": 1.42508,
+     "prev_date": "2026-12-08",
+     "value": 1.42473,
+     "yield": false
+    }
+   },
    "scale": null,
    "short": "BoC decision",
    "source": "central_banks.yaml (date); time is the usual announcement time",
@@ -211,8 +222,8 @@
    "unit": "%"
   },
   "cb_fed:2026-12-09": {
-   "actual": null,
-   "actual_str": "n/a",
+   "actual": 4.25,
+   "actual_str": "4.25%",
    "bank": "fed",
    "category": "Central banks",
    "country": "US",
@@ -226,14 +237,34 @@
    "label": "Federal Reserve rate decision",
    "name": "Federal Reserve rate decision",
    "period": "Dec. 10, 2026",
-   "previous": "4.00%",
-   "previous_str": "4.00%",
+   "previous": 4,
+   "previous_str": "4%",
+   "reaction": {
+    "DXY": {
+     "basis": "close",
+     "change": -0.08592324013602104,
+     "name": "Dollar index (DXY)",
+     "prev": 104.739998,
+     "prev_date": "2026-12-08",
+     "value": 104.650002,
+     "yield": false
+    },
+    "US2Y": {
+     "basis": "close",
+     "change": -4.699999999999971,
+     "name": "US 2Y",
+     "prev": 4.824,
+     "prev_date": "2026-12-08",
+     "value": 4.777,
+     "yield": true
+    }
+   },
    "scale": null,
    "short": "Fed decision",
    "source": "central_banks.yaml (date) + TradingView (time, consensus, actual)",
    "source_url": "http://www.federalreserve.gov/",
-   "surprise": null,
-   "surprise_str": "n/a",
+   "surprise": 0.0,
+   "surprise_str": "0%",
    "time": "2026-12-09T19:00:00+00:00",
    "tv_title": "Interest Rate",
    "unit": "%"
@@ -332,6 +363,17 @@
    "period": "Dec. 9, 2026",
    "previous": 2.75,
    "previous_str": "2.75%",
+   "reaction": {
+    "AUDUSD": {
+     "basis": "close",
+     "change": -0.04559270516718561,
+     "name": "AUD/USD",
+     "prev": 0.658,
+     "prev_date": "2026-12-08",
+     "value": 0.6577,
+     "yield": false
+    }
+   },
    "scale": null,
    "short": "RBNZ decision",
    "source": "central_banks.yaml (date) + TradingView (time, consensus, actual)",
@@ -369,6 +411,30 @@
    "time": "2026-12-10T08:30:00+00:00",
    "tv_title": "SNB Interest Rate Decision",
    "unit": "%"
+  },
+  "cbmin_fed:2026-12-30": {
+   "actual": null,
+   "actual_str": "n/a",
+   "category": "Central banks",
+   "country": "US",
+   "country_name": "US",
+   "flag": "\ud83c\uddfa\ud83c\uddf8",
+   "forecast": null,
+   "forecast_str": "n/a",
+   "id": "cbmin_fed",
+   "key": "cbmin_fed:2026-12-30",
+   "kind": "minutes",
+   "label": "Fed minutes (09 Dec meeting)",
+   "name": "Fed minutes (09 Dec meeting)",
+   "previous": null,
+   "previous_str": "n/a",
+   "scale": null,
+   "short": "Fed minutes",
+   "source": "Derived from central_banks.yaml: published 21 days after the meeting",
+   "surprise": null,
+   "surprise_str": "n/a",
+   "time": "2026-12-30T19:00:00+00:00",
+   "unit": null
   },
   "cbmin_rba:2026-12-22": {
    "actual": null,
@@ -411,6 +477,26 @@
    "period": "Nov. 2026",
    "previous": 0.7,
    "previous_str": "0.7%",
+   "reaction": {
+    "SHCOMP": {
+     "basis": "close",
+     "change": -0.12429751211456841,
+     "name": "Shanghai Composite",
+     "prev": 3639.594971,
+     "prev_date": "2026-12-08",
+     "value": 3635.071045,
+     "yield": false
+    },
+    "USDCNY": {
+     "basis": "close",
+     "change": 0.12301045588873905,
+     "name": "USD/CNY",
+     "prev": 6.6661,
+     "prev_date": "2026-12-08",
+     "value": 6.6743,
+     "yield": false
+    }
+   },
    "scale": null,
    "short": "CN CPI",
    "source": "TradingView economic calendar",
@@ -421,41 +507,30 @@
    "tv_title": "Inflation Rate YoY",
    "unit": "%"
   },
-  "cn_pmi:2026-11-30T01:30": {
-   "actual": 49.4,
-   "actual_str": "49.4",
+  "cn_pmi:2026-12-31T01:30": {
+   "actual": null,
+   "actual_str": "n/a",
    "category": "Growth",
    "country": "CN",
    "country_name": "China",
    "flag": "\ud83c\udde8\ud83c\uddf3",
-   "forecast": 49.4,
-   "forecast_str": "49.4",
+   "forecast": null,
+   "forecast_str": "n/a",
    "id": "cn_pmi",
-   "key": "cn_pmi:2026-11-30T01:30",
+   "key": "cn_pmi:2026-12-31T01:30",
    "kind": "data",
    "label": "China NBS manufacturing PMI",
    "name": "NBS manufacturing PMI",
-   "period": "Nov. 2026",
-   "previous": 49.3,
-   "previous_str": "49.3",
-   "reaction": {
-    "SHCOMP": {
-     "basis": "close",
-     "change": 1.885633466854686,
-     "name": "Shanghai Composite",
-     "prev": 3606.487061,
-     "prev_date": "2026-11-27",
-     "value": 3674.492188,
-     "yield": false
-    }
-   },
+   "period": "Dec. 2026",
+   "previous": 49.4,
+   "previous_str": "49.4",
    "scale": null,
    "short": "CN PMI",
    "source": "TradingView economic calendar",
    "source_url": "http://www.stats.gov.cn/",
-   "surprise": 0.0,
-   "surprise_str": "0",
-   "time": "2026-11-30T01:30:00+00:00",
+   "surprise": null,
+   "surprise_str": "n/a",
+   "time": "2026-12-31T01:30:00+00:00",
    "tv_title": "NBS Manufacturing PMI",
    "unit": null
   },
@@ -759,33 +834,6 @@
    "time": "2026-12-16T00:30:00+00:00",
    "tv_title": "S&P Global Manufacturing PMI Flash",
    "unit": null
-  },
-  "jp_retail:2026-11-29T23:50": {
-   "actual": 3.6,
-   "actual_str": "3.6%",
-   "category": "Growth",
-   "country": "JP",
-   "country_name": "Japan",
-   "flag": "\ud83c\uddef\ud83c\uddf5",
-   "forecast": 2.7,
-   "forecast_str": "2.7%",
-   "id": "jp_retail",
-   "key": "jp_retail:2026-11-29T23:50",
-   "kind": "data",
-   "label": "Japan Retail sales y/y",
-   "name": "Retail sales y/y",
-   "period": "Oct. 2026",
-   "previous": 2.4,
-   "previous_str": "2.4%",
-   "scale": null,
-   "short": "JP retail",
-   "source": "TradingView economic calendar",
-   "source_url": "http://www.meti.go.jp",
-   "surprise": 0.9,
-   "surprise_str": "+0.9%",
-   "time": "2026-11-29T23:50:00+00:00",
-   "tv_title": "Retail Sales YoY",
-   "unit": "%"
   },
   "jp_retail:2026-12-27T23:50": {
    "actual": null,
