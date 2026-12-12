@@ -27,53 +27,6 @@
    "tv_title": "Employment Change",
    "unit": null
   },
-  "au_gdp:2026-12-02T00:30": {
-   "actual": 0.3,
-   "actual_str": "0.3%",
-   "category": "Growth",
-   "country": "AU",
-   "country_name": "Australia",
-   "flag": "\ud83c\udde6\ud83c\uddfa",
-   "forecast": 0.5,
-   "forecast_str": "0.5%",
-   "id": "au_gdp",
-   "key": "au_gdp:2026-12-02T00:30",
-   "kind": "data",
-   "label": "Australia GDP q/q",
-   "name": "GDP q/q",
-   "period": "Q3 2026",
-   "previous": 0.5,
-   "previous_str": "0.5%",
-   "reaction": {
-    "AS51": {
-     "basis": "close",
-     "change": 0.75458883475088,
-     "name": "ASX 200",
-     "prev": 8998.200195,
-     "prev_date": "2026-12-01",
-     "value": 9066.099609,
-     "yield": false
-    },
-    "AUDUSD": {
-     "basis": "close",
-     "change": 0.13910498041189712,
-     "name": "AUD/USD",
-     "prev": 0.661371,
-     "prev_date": "2026-12-01",
-     "value": 0.662291,
-     "yield": false
-    }
-   },
-   "scale": null,
-   "short": "AU GDP",
-   "source": "TradingView economic calendar",
-   "source_url": "http://www.abs.gov.au",
-   "surprise": -0.2,
-   "surprise_str": "-0.2%",
-   "time": "2026-12-02T00:30:00+00:00",
-   "tv_title": "GDP Growth Rate QoQ",
-   "unit": "%"
-  },
   "au_unemp:2026-12-17T00:30": {
    "actual": null,
    "actual_str": "n/a",
@@ -637,53 +590,6 @@
    "tv_title": "Retail Sales MoM",
    "unit": "%"
   },
-  "ea_unemp:2026-12-02T10:00": {
-   "actual": 6.6,
-   "actual_str": "6.6%",
-   "category": "Jobs",
-   "country": "EU",
-   "country_name": "Euro area",
-   "flag": "\ud83c\uddea\ud83c\uddfa",
-   "forecast": 6.5,
-   "forecast_str": "6.5%",
-   "id": "ea_unemp",
-   "key": "ea_unemp:2026-12-02T10:00",
-   "kind": "data",
-   "label": "Euro area Unemployment rate",
-   "name": "Unemployment rate",
-   "period": "Oct. 2026",
-   "previous": 6.5,
-   "previous_str": "6.5%",
-   "reaction": {
-    "DE10Y": {
-     "basis": "close",
-     "change": -1.4899999999999913,
-     "name": "Germany 10Y",
-     "prev": 3.3264,
-     "prev_date": "2026-12-01",
-     "value": 3.3115,
-     "yield": true
-    },
-    "EURUSD": {
-     "basis": "close",
-     "change": -0.22475564944366422,
-     "name": "EUR/USD",
-     "prev": 1.088293,
-     "prev_date": "2026-12-01",
-     "value": 1.085847,
-     "yield": false
-    }
-   },
-   "scale": null,
-   "short": "EA unemp.",
-   "source": "TradingView economic calendar",
-   "source_url": "https://ec.europa.eu/eurostat/",
-   "surprise": 0.1,
-   "surprise_str": "+0.1%",
-   "time": "2026-12-02T10:00:00+00:00",
-   "tv_title": "Unemployment Rate",
-   "unit": "%"
-  },
   "jp_ccpi:2026-12-17T23:30": {
    "actual": null,
    "actual_str": "n/a",
@@ -890,6 +796,26 @@
    "period": "Oct. 2026",
    "previous": 0.2,
    "previous_str": "0.2%",
+   "reaction": {
+    "GB10Y": {
+     "basis": "close",
+     "change": -7.989999999999942,
+     "name": "UK 10Y",
+     "prev": 5.1118,
+     "prev_date": "2026-12-10",
+     "value": 5.0319,
+     "yield": true
+    },
+    "GBPUSD": {
+     "basis": "close",
+     "change": -1.0932998222276669,
+     "name": "GBP/USD",
+     "prev": 1.30504,
+     "prev_date": "2026-12-10",
+     "value": 1.290772,
+     "yield": false
+    }
+   },
    "scale": null,
    "short": "UK GDP m/m",
    "source": "TradingView economic calendar",
