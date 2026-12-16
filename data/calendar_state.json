@@ -1,5 +1,32 @@
 {
  "events": {
+  "au_cpi:2027-01-06T00:30": {
+   "actual": null,
+   "actual_str": "n/a",
+   "category": "Inflation",
+   "country": "AU",
+   "country_name": "Australia",
+   "flag": "\ud83c\udde6\ud83c\uddfa",
+   "forecast": null,
+   "forecast_str": "n/a",
+   "id": "au_cpi",
+   "key": "au_cpi:2027-01-06T00:30",
+   "kind": "data",
+   "label": "Australia Monthly CPI y/y",
+   "name": "Monthly CPI y/y",
+   "period": "Nov. 2026",
+   "previous": 4.9,
+   "previous_str": "4.9%",
+   "scale": null,
+   "short": "AU CPI",
+   "source": "TradingView economic calendar",
+   "source_url": "http://www.abs.gov.au/",
+   "surprise": null,
+   "surprise_str": "n/a",
+   "time": "2027-01-06T00:30:00+00:00",
+   "tv_title": "Inflation Rate YoY",
+   "unit": "%"
+  },
   "au_emp:2026-12-17T00:30": {
    "actual": null,
    "actual_str": "n/a",
@@ -26,6 +53,33 @@
    "time": "2026-12-17T00:30:00+00:00",
    "tv_title": "Employment Change",
    "unit": null
+  },
+  "au_qcpi:2027-01-06T00:30": {
+   "actual": null,
+   "actual_str": "n/a",
+   "category": "Inflation",
+   "country": "AU",
+   "country_name": "Australia",
+   "flag": "\ud83c\udde6\ud83c\uddfa",
+   "forecast": null,
+   "forecast_str": "n/a",
+   "id": "au_qcpi",
+   "key": "au_qcpi:2027-01-06T00:30",
+   "kind": "data",
+   "label": "Australia Quarterly CPI y/y",
+   "name": "Quarterly CPI y/y",
+   "period": "Q4 2026",
+   "previous": 3.9,
+   "previous_str": "3.9%",
+   "scale": null,
+   "short": "AU qtr CPI",
+   "source": "TradingView economic calendar",
+   "source_url": "http://www.abs.gov.au",
+   "surprise": null,
+   "surprise_str": "n/a",
+   "time": "2027-01-06T00:30:00+00:00",
+   "tv_title": "Quarterly Inflation Rate YoY",
+   "unit": "%"
   },
   "au_unemp:2026-12-17T00:30": {
    "actual": null,
@@ -551,6 +605,15 @@
      "prev_date": "2026-12-14",
      "value": 3627.564209,
      "yield": false
+    },
+    "USDCNY": {
+     "basis": "close",
+     "change": 0.0,
+     "name": "USD/CNY",
+     "prev": 6.6781,
+     "prev_date": "2026-12-14",
+     "value": 6.6781,
+     "yield": false
     }
    },
    "scale": null,
@@ -689,6 +752,17 @@
    "period": "Dec. 2026",
    "previous": null,
    "previous_str": "n/a",
+   "reaction": {
+    "JP10Y": {
+     "basis": "close",
+     "change": -0.8000000000000007,
+     "name": "Japan 10Y",
+     "prev": 2.571,
+     "prev_date": "2026-12-15",
+     "value": 2.563,
+     "yield": true
+    }
+   },
    "scale": null,
    "short": "JP PMI",
    "source": "TradingView economic calendar",
@@ -754,8 +828,8 @@
    "unit": "%"
   },
   "uk_ccpi:2026-12-16T07:00": {
-   "actual": null,
-   "actual_str": "n/a",
+   "actual": 2.8,
+   "actual_str": "2.8%",
    "category": "Inflation",
    "country": "GB",
    "country_name": "UK",
@@ -774,15 +848,15 @@
    "short": "UK core CPI",
    "source": "TradingView economic calendar",
    "source_url": "http://www.ons.gov.uk/",
-   "surprise": null,
-   "surprise_str": "n/a",
+   "surprise": -0.1,
+   "surprise_str": "-0.1%",
    "time": "2026-12-16T07:00:00+00:00",
    "tv_title": "Core Inflation Rate YoY",
    "unit": "%"
   },
   "uk_cpi:2026-12-16T07:00": {
-   "actual": null,
-   "actual_str": "n/a",
+   "actual": 3.6,
+   "actual_str": "3.6%",
    "category": "Inflation",
    "country": "GB",
    "country_name": "UK",
@@ -801,8 +875,8 @@
    "short": "UK CPI",
    "source": "TradingView economic calendar",
    "source_url": "http://www.ons.gov.uk/",
-   "surprise": null,
-   "surprise_str": "n/a",
+   "surprise": -0.1,
+   "surprise_str": "-0.1%",
    "time": "2026-12-16T07:00:00+00:00",
    "tv_title": "Inflation Rate YoY",
    "unit": "%"
@@ -925,6 +999,26 @@
    "period": "Oct. 2026",
    "previous": 4.6,
    "previous_str": "4.6%",
+   "reaction": {
+    "GB10Y": {
+     "basis": "close",
+     "change": -4.5399999999999885,
+     "name": "UK 10Y",
+     "prev": 5.0183,
+     "prev_date": "2026-12-14",
+     "value": 4.9729,
+     "yield": true
+    },
+    "GBPUSD": {
+     "basis": "close",
+     "change": -0.5319251882950016,
+     "name": "GBP/USD",
+     "prev": 1.291723,
+     "prev_date": "2026-12-14",
+     "value": 1.284852,
+     "yield": false
+    }
+   },
    "scale": null,
    "short": "UK jobs",
    "source": "TradingView economic calendar",
@@ -952,6 +1046,26 @@
    "period": "Oct. 2026",
    "previous": 3.7,
    "previous_str": "3.7%",
+   "reaction": {
+    "GB10Y": {
+     "basis": "close",
+     "change": -4.5399999999999885,
+     "name": "UK 10Y",
+     "prev": 5.0183,
+     "prev_date": "2026-12-14",
+     "value": 4.9729,
+     "yield": true
+    },
+    "GBPUSD": {
+     "basis": "close",
+     "change": -0.5319251882950016,
+     "name": "GBP/USD",
+     "prev": 1.291723,
+     "prev_date": "2026-12-14",
+     "value": 1.284852,
+     "yield": false
+    }
+   },
    "scale": null,
    "short": "UK wages",
    "source": "TradingView economic calendar",
