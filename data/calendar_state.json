@@ -28,8 +28,8 @@
    "unit": "%"
   },
   "au_emp:2026-12-17T00:30": {
-   "actual": null,
-   "actual_str": "n/a",
+   "actual": 17.9,
+   "actual_str": "17.9K",
    "category": "Jobs",
    "country": "AU",
    "country_name": "Australia",
@@ -42,14 +42,25 @@
    "label": "Australia Employment change",
    "name": "Employment change",
    "period": "Nov. 2026",
-   "previous": -43.5,
-   "previous_str": "-43.5K",
+   "previous": -43.9,
+   "previous_str": "-43.9K",
+   "reaction": {
+    "AS51": {
+     "basis": "close",
+     "change": 0.029817079709948402,
+     "name": "ASX 200",
+     "prev": 8721.799805,
+     "prev_date": "2026-12-16",
+     "value": 8724.400391,
+     "yield": false
+    }
+   },
    "scale": "K",
    "short": "AU jobs",
    "source": "TradingView economic calendar",
    "source_url": "http://www.abs.gov.au",
-   "surprise": null,
-   "surprise_str": "n/a",
+   "surprise": -7.1,
+   "surprise_str": "-7.1K",
    "time": "2026-12-17T00:30:00+00:00",
    "tv_title": "Employment Change",
    "unit": null
@@ -82,8 +93,8 @@
    "unit": "%"
   },
   "au_unemp:2026-12-17T00:30": {
-   "actual": null,
-   "actual_str": "n/a",
+   "actual": 4.8,
+   "actual_str": "4.8%",
    "category": "Jobs",
    "country": "AU",
    "country_name": "Australia",
@@ -98,12 +109,23 @@
    "period": "Nov. 2026",
    "previous": 4.9,
    "previous_str": "4.9%",
+   "reaction": {
+    "AS51": {
+     "basis": "close",
+     "change": 0.029817079709948402,
+     "name": "ASX 200",
+     "prev": 8721.799805,
+     "prev_date": "2026-12-16",
+     "value": 8724.400391,
+     "yield": false
+    }
+   },
    "scale": null,
    "short": "AU unemp.",
    "source": "TradingView economic calendar",
    "source_url": "http://www.abs.gov.au/",
-   "surprise": null,
-   "surprise_str": "n/a",
+   "surprise": -0.1,
+   "surprise_str": "-0.1%",
    "time": "2026-12-17T00:30:00+00:00",
    "tv_title": "Unemployment Rate",
    "unit": "%"
@@ -706,6 +728,15 @@
      "prev_date": "2026-12-15",
      "value": 3.1005,
      "yield": true
+    },
+    "EURUSD": {
+     "basis": "close",
+     "change": 0.15274750028388961,
+     "name": "EUR/USD",
+     "prev": 1.074322,
+     "prev_date": "2026-12-15",
+     "value": 1.075963,
+     "yield": false
     }
    },
    "scale": null,
@@ -717,6 +748,33 @@
    "time": "2026-12-16T09:00:00+00:00",
    "tv_title": "S&P Global Manufacturing PMI Flash",
    "unit": null
+  },
+  "ea_unemp:2027-01-07T10:00": {
+   "actual": null,
+   "actual_str": "n/a",
+   "category": "Jobs",
+   "country": "EU",
+   "country_name": "Euro area",
+   "flag": "\ud83c\uddea\ud83c\uddfa",
+   "forecast": null,
+   "forecast_str": "n/a",
+   "id": "ea_unemp",
+   "key": "ea_unemp:2027-01-07T10:00",
+   "kind": "data",
+   "label": "Euro area Unemployment rate",
+   "name": "Unemployment rate",
+   "period": "Nov. 2026",
+   "previous": 6.6,
+   "previous_str": "6.6%",
+   "scale": null,
+   "short": "EA unemp.",
+   "source": "TradingView economic calendar",
+   "source_url": "https://ec.europa.eu/eurostat/",
+   "surprise": null,
+   "surprise_str": "n/a",
+   "time": "2027-01-07T10:00:00+00:00",
+   "tv_title": "Unemployment Rate",
+   "unit": "%"
   },
   "ie_hicp:2027-01-05T11:00": {
    "actual": null,
@@ -826,6 +884,15 @@
      "prev_date": "2026-12-15",
      "value": 2.563,
      "yield": true
+    },
+    "USDJPY": {
+     "basis": "close",
+     "change": 0.019167666906794167,
+     "name": "USD/JPY",
+     "prev": 161.761993,
+     "prev_date": "2026-12-15",
+     "value": 161.792999,
+     "yield": false
     }
    },
    "scale": null,
@@ -909,6 +976,26 @@
    "period": "Nov. 2026",
    "previous": 2.8,
    "previous_str": "2.8%",
+   "reaction": {
+    "GB10Y": {
+     "basis": "close",
+     "change": -0.5799999999999805,
+     "name": "UK 10Y",
+     "prev": 4.9729,
+     "prev_date": "2026-12-15",
+     "value": 4.9671,
+     "yield": true
+    },
+    "GBPUSD": {
+     "basis": "close",
+     "change": -0.06164134079257311,
+     "name": "GBP/USD",
+     "prev": 1.284852,
+     "prev_date": "2026-12-15",
+     "value": 1.28406,
+     "yield": false
+    }
+   },
    "scale": null,
    "short": "UK core CPI",
    "source": "TradingView economic calendar",
@@ -936,6 +1023,26 @@
    "period": "Nov. 2026",
    "previous": 3.6,
    "previous_str": "3.6%",
+   "reaction": {
+    "GB10Y": {
+     "basis": "close",
+     "change": -0.5799999999999805,
+     "name": "UK 10Y",
+     "prev": 4.9729,
+     "prev_date": "2026-12-15",
+     "value": 4.9671,
+     "yield": true
+    },
+    "GBPUSD": {
+     "basis": "close",
+     "change": -0.06164134079257311,
+     "name": "GBP/USD",
+     "prev": 1.284852,
+     "prev_date": "2026-12-15",
+     "value": 1.28406,
+     "yield": false
+    }
+   },
    "scale": null,
    "short": "UK CPI",
    "source": "TradingView economic calendar",
@@ -1010,6 +1117,26 @@
    "period": "Dec. 2026",
    "previous": "52.7",
    "previous_str": "52.7",
+   "reaction": {
+    "GB10Y": {
+     "basis": "close",
+     "change": -0.5799999999999805,
+     "name": "UK 10Y",
+     "prev": 4.9729,
+     "prev_date": "2026-12-15",
+     "value": 4.9671,
+     "yield": true
+    },
+    "GBPUSD": {
+     "basis": "close",
+     "change": -0.06164134079257311,
+     "name": "GBP/USD",
+     "prev": 1.284852,
+     "prev_date": "2026-12-15",
+     "value": 1.28406,
+     "yield": false
+    }
+   },
    "scale": null,
    "short": "UK PMI",
    "source": "TradingView economic calendar",
@@ -1535,6 +1662,26 @@
    "period": "Dec. 2026",
    "previous": "54.5",
    "previous_str": "54.5",
+   "reaction": {
+    "DXY": {
+     "basis": "close",
+     "change": 0.8513072185839299,
+     "name": "Dollar index (DXY)",
+     "prev": 105.720001,
+     "prev_date": "2026-12-15",
+     "value": 106.620003,
+     "yield": false
+    },
+    "US2Y": {
+     "basis": "close",
+     "change": 2.200000000000024,
+     "name": "US 2Y",
+     "prev": 4.691,
+     "prev_date": "2026-12-15",
+     "value": 4.713,
+     "yield": true
+    }
+   },
    "scale": null,
    "short": "US PMI",
    "source": "TradingView economic calendar",
@@ -1562,6 +1709,26 @@
    "period": "Nov. 2026",
    "previous": 0.3,
    "previous_str": "0.3%",
+   "reaction": {
+    "DXY": {
+     "basis": "close",
+     "change": 0.8513072185839299,
+     "name": "Dollar index (DXY)",
+     "prev": 105.720001,
+     "prev_date": "2026-12-15",
+     "value": 106.620003,
+     "yield": false
+    },
+    "US2Y": {
+     "basis": "close",
+     "change": 2.200000000000024,
+     "name": "US 2Y",
+     "prev": 4.691,
+     "prev_date": "2026-12-15",
+     "value": 4.713,
+     "yield": true
+    }
+   },
    "scale": null,
    "short": "US retail",
    "source": "TradingView economic calendar",
