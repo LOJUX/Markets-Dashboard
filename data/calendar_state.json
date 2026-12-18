@@ -53,6 +53,15 @@
      "prev_date": "2026-12-16",
      "value": 8724.400391,
      "yield": false
+    },
+    "AUDUSD": {
+     "basis": "close",
+     "change": -0.5925165624708573,
+     "name": "AUD/USD",
+     "prev": 0.64302,
+     "prev_date": "2026-12-16",
+     "value": 0.63921,
+     "yield": false
     }
    },
    "scale": "K",
@@ -117,6 +126,15 @@
      "prev": 8721.799805,
      "prev_date": "2026-12-16",
      "value": 8724.400391,
+     "yield": false
+    },
+    "AUDUSD": {
+     "basis": "close",
+     "change": -0.5925165624708573,
+     "name": "AUD/USD",
+     "prev": 0.64302,
+     "prev_date": "2026-12-16",
+     "value": 0.63921,
      "yield": false
     }
    },
@@ -184,6 +202,26 @@
    "period": "Dec. 2026",
    "previous": 4,
    "previous_str": "4%",
+   "reaction": {
+    "GB10Y": {
+     "basis": "close",
+     "change": 7.249999999999979,
+     "name": "UK 10Y",
+     "prev": 4.9671,
+     "prev_date": "2026-12-16",
+     "value": 5.0396,
+     "yield": true
+    },
+    "GBPUSD": {
+     "basis": "close",
+     "change": -0.624036259987859,
+     "name": "GBP/USD",
+     "prev": 1.28406,
+     "prev_date": "2026-12-16",
+     "value": 1.276047,
+     "yield": false
+    }
+   },
    "scale": null,
    "short": "BoE decision",
    "source": "central_banks.yaml (date) + TradingView (time, consensus, actual)",
@@ -195,8 +233,8 @@
    "unit": "%"
   },
   "cb_boj:2026-12-18": {
-   "actual": null,
-   "actual_str": "n/a",
+   "actual": 1.5,
+   "actual_str": "1.5%",
    "bank": "boj",
    "category": "Central banks",
    "country": "JP",
@@ -209,15 +247,26 @@
    "kind": "cb",
    "label": "Bank of Japan rate decision",
    "name": "Bank of Japan rate decision",
-   "period": "Dec. 18, 2026",
-   "previous": "<1.25%",
-   "previous_str": "<1.25%",
+   "period": "Dec. 21, 2026",
+   "previous": 1.25,
+   "previous_str": "1.25%",
+   "reaction": {
+    "JP10Y": {
+     "basis": "close",
+     "change": 3.799999999999981,
+     "name": "Japan 10Y",
+     "prev": 2.657,
+     "prev_date": "2026-12-17",
+     "value": 2.695,
+     "yield": true
+    }
+   },
    "scale": null,
    "short": "BoJ decision",
    "source": "central_banks.yaml (date) + TradingView (time, consensus, actual)",
    "source_url": "https://www.boj.or.jp",
-   "surprise": null,
-   "surprise_str": "n/a",
+   "surprise": 0.0,
+   "surprise_str": "0%",
    "time": "2026-12-18T02:30:00+00:00",
    "tv_title": "Interest Rate",
    "unit": "%"
@@ -249,6 +298,15 @@
      "prev_date": "2026-12-16",
      "value": 3.1827,
      "yield": true
+    },
+    "EURUSD": {
+     "basis": "close",
+     "change": -0.8174072900276386,
+     "name": "EUR/USD",
+     "prev": 1.075963,
+     "prev_date": "2026-12-16",
+     "value": 1.067168,
+     "yield": false
     }
    },
    "scale": null,
@@ -335,54 +393,6 @@
    "surprise_str": "n/a",
    "time": "2026-12-21T01:00:00+00:00",
    "tv_title": "Loan Prime Rate 1Y",
-   "unit": "%"
-  },
-  "cb_rba:2026-12-08": {
-   "actual": 4.85,
-   "actual_str": "4.85%",
-   "bank": "rba",
-   "category": "Central banks",
-   "country": "AU",
-   "country_name": "Australia",
-   "flag": "\ud83c\udde6\ud83c\uddfa",
-   "forecast": 4.85,
-   "forecast_str": "4.85%",
-   "id": "cb_rba",
-   "key": "cb_rba:2026-12-08",
-   "kind": "cb",
-   "label": "Reserve Bank of Australia rate decision",
-   "name": "Reserve Bank of Australia rate decision",
-   "period": "Dec. 2026",
-   "previous": 4.85,
-   "previous_str": "4.85%",
-   "reaction": {
-    "AS51": {
-     "basis": "close",
-     "change": -0.06890981579109612,
-     "name": "ASX 200",
-     "prev": 9142.099609,
-     "prev_date": "2026-12-07",
-     "value": 9135.799805,
-     "yield": false
-    },
-    "AUDUSD": {
-     "basis": "close",
-     "change": -0.09580478295129202,
-     "name": "AUD/USD",
-     "prev": 0.658631,
-     "prev_date": "2026-12-07",
-     "value": 0.658,
-     "yield": false
-    }
-   },
-   "scale": null,
-   "short": "RBA decision",
-   "source": "central_banks.yaml (date) + TradingView (time, consensus, actual)",
-   "source_url": "http://www.rba.gov.au/",
-   "surprise": 0.0,
-   "surprise_str": "0%",
-   "time": "2026-12-08T03:30:00+00:00",
-   "tv_title": "RBA Interest Rate Decision",
    "unit": "%"
   },
   "cb_rbnz:2026-12-09": {
@@ -760,6 +770,33 @@
    "tv_title": "S&P Global Manufacturing PMI Flash",
    "unit": null
   },
+  "ea_retail:2027-01-08T10:00": {
+   "actual": null,
+   "actual_str": "n/a",
+   "category": "Growth",
+   "country": "EU",
+   "country_name": "Euro area",
+   "flag": "\ud83c\uddea\ud83c\uddfa",
+   "forecast": null,
+   "forecast_str": "n/a",
+   "id": "ea_retail",
+   "key": "ea_retail:2027-01-08T10:00",
+   "kind": "data",
+   "label": "Euro area Retail sales m/m",
+   "name": "Retail sales m/m",
+   "period": "Nov. 2026",
+   "previous": 0.4,
+   "previous_str": "0.4%",
+   "scale": null,
+   "short": "EA retail",
+   "source": "TradingView economic calendar",
+   "source_url": "https://ec.europa.eu/eurostat/",
+   "surprise": null,
+   "surprise_str": "n/a",
+   "time": "2027-01-08T10:00:00+00:00",
+   "tv_title": "Retail Sales MoM",
+   "unit": "%"
+  },
   "ea_unemp:2027-01-07T10:00": {
    "actual": null,
    "actual_str": "n/a",
@@ -815,8 +852,8 @@
    "unit": "%"
   },
   "jp_ccpi:2026-12-17T23:30": {
-   "actual": null,
-   "actual_str": "n/a",
+   "actual": 2.6,
+   "actual_str": "2.6%",
    "category": "Inflation",
    "country": "JP",
    "country_name": "Japan",
@@ -831,19 +868,39 @@
    "period": "Nov. 2026",
    "previous": 2.2,
    "previous_str": "2.2%",
+   "reaction": {
+    "JP10Y": {
+     "basis": "close",
+     "change": 9.399999999999986,
+     "name": "Japan 10Y",
+     "prev": 2.563,
+     "prev_date": "2026-12-16",
+     "value": 2.657,
+     "yield": true
+    },
+    "USDJPY": {
+     "basis": "close",
+     "change": 0.2169426379197148,
+     "name": "USD/JPY",
+     "prev": 161.792999,
+     "prev_date": "2026-12-16",
+     "value": 162.143997,
+     "yield": false
+    }
+   },
    "scale": null,
    "short": "JP core CPI",
    "source": "TradingView economic calendar",
    "source_url": "https://www.stat.go.jp",
-   "surprise": null,
-   "surprise_str": "n/a",
+   "surprise": 0.0,
+   "surprise_str": "0%",
    "time": "2026-12-17T23:30:00+00:00",
    "tv_title": "Core Inflation Rate YoY",
    "unit": "%"
   },
   "jp_cpi:2026-12-17T23:30": {
-   "actual": null,
-   "actual_str": "n/a",
+   "actual": 2.5,
+   "actual_str": "2.5%",
    "category": "Inflation",
    "country": "JP",
    "country_name": "Japan",
@@ -859,12 +916,32 @@
    "period": "Nov. 2026",
    "previous": 2.3,
    "previous_str": "2.3%",
+   "reaction": {
+    "JP10Y": {
+     "basis": "close",
+     "change": 9.399999999999986,
+     "name": "Japan 10Y",
+     "prev": 2.563,
+     "prev_date": "2026-12-16",
+     "value": 2.657,
+     "yield": true
+    },
+    "USDJPY": {
+     "basis": "close",
+     "change": 0.2169426379197148,
+     "name": "USD/JPY",
+     "prev": 161.792999,
+     "prev_date": "2026-12-16",
+     "value": 162.143997,
+     "yield": false
+    }
+   },
    "scale": null,
    "short": "JP CPI",
    "source": "TradingView economic calendar",
    "source_url": "http://www.stat.go.jp",
-   "surprise": null,
-   "surprise_str": "n/a",
+   "surprise": -0.1,
+   "surprise_str": "-0.1%",
    "time": "2026-12-17T23:30:00+00:00",
    "tv_title": "Inflation Rate YoY",
    "unit": "%"
@@ -950,8 +1027,8 @@
    "country": "JP",
    "country_name": "Japan",
    "flag": "\ud83c\uddef\ud83c\uddf5",
-   "forecast": null,
-   "forecast_str": "n/a",
+   "forecast": 2.4,
+   "forecast_str": "2.4%",
    "id": "jp_unemp",
    "key": "jp_unemp:2026-12-24T23:30",
    "kind": "data",
@@ -1159,8 +1236,8 @@
    "unit": null
   },
   "uk_retail:2026-12-18T07:00": {
-   "actual": null,
-   "actual_str": "n/a",
+   "actual": 0.3,
+   "actual_str": "0.3%",
    "category": "Growth",
    "country": "GB",
    "country_name": "UK",
@@ -1173,14 +1250,14 @@
    "label": "UK Retail sales m/m",
    "name": "Retail sales m/m",
    "period": "Nov. 2026",
-   "previous": 0.7,
-   "previous_str": "0.7%",
+   "previous": 0.6,
+   "previous_str": "0.6%",
    "scale": null,
    "short": "UK retail",
    "source": "TradingView economic calendar",
    "source_url": "http://www.ons.gov.uk/",
-   "surprise": null,
-   "surprise_str": "n/a",
+   "surprise": 0.5,
+   "surprise_str": "+0.5%",
    "time": "2026-12-18T07:00:00+00:00",
    "tv_title": "Retail Sales MoM",
    "unit": "%"
@@ -1390,6 +1467,26 @@
    "period": "w/o Dec. 7, 2026",
    "previous": 195,
    "previous_str": "195K",
+   "reaction": {
+    "DXY": {
+     "basis": "close",
+     "change": -0.5346088763475199,
+     "name": "Dollar index (DXY)",
+     "prev": 106.620003,
+     "prev_date": "2026-12-16",
+     "value": 106.050003,
+     "yield": false
+    },
+    "US2Y": {
+     "basis": "close",
+     "change": 7.800000000000029,
+     "name": "US 2Y",
+     "prev": 4.713,
+     "prev_date": "2026-12-16",
+     "value": 4.791,
+     "yield": true
+    }
+   },
    "scale": "K",
    "short": "Claims",
    "source": "TradingView economic calendar",
