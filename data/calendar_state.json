@@ -310,6 +310,15 @@
      "prev_date": "2026-12-18",
      "value": 3624.26123,
      "yield": false
+    },
+    "USDCNY": {
+     "basis": "close",
+     "change": 0.0,
+     "name": "USD/CNY",
+     "prev": 6.7052,
+     "prev_date": "2026-12-18",
+     "value": 6.7052,
+     "yield": false
     }
    },
    "scale": null,
