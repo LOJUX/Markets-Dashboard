@@ -1096,6 +1096,26 @@
    "period": "w/o Dec. 14, 2026",
    "previous": 181,
    "previous_str": "181K",
+   "reaction": {
+    "DXY": {
+     "basis": "close",
+     "change": 0.24503062628375982,
+     "name": "Dollar index (DXY)",
+     "prev": 106.110001,
+     "prev_date": "2026-12-22",
+     "value": 106.370003,
+     "yield": false
+    },
+    "US2Y": {
+     "basis": "close",
+     "change": 2.200000000000024,
+     "name": "US 2Y",
+     "prev": 4.843,
+     "prev_date": "2026-12-22",
+     "value": 4.865,
+     "yield": true
+    }
+   },
    "scale": "K",
    "short": "Claims",
    "source": "TradingView economic calendar",
@@ -1177,6 +1197,26 @@
    "period": "Nov. 2026",
    "previous": 0.3,
    "previous_str": "0.3%",
+   "reaction": {
+    "DXY": {
+     "basis": "close",
+     "change": 0.24503062628375982,
+     "name": "Dollar index (DXY)",
+     "prev": 106.110001,
+     "prev_date": "2026-12-22",
+     "value": 106.370003,
+     "yield": false
+    },
+    "US2Y": {
+     "basis": "close",
+     "change": 2.200000000000024,
+     "name": "US 2Y",
+     "prev": 4.843,
+     "prev_date": "2026-12-22",
+     "value": 4.865,
+     "yield": true
+    }
+   },
    "scale": null,
    "short": "Core PCE",
    "source": "TradingView economic calendar",
@@ -1366,6 +1406,26 @@
    "period": "Nov. 2026",
    "previous": 3.9,
    "previous_str": "3.9%",
+   "reaction": {
+    "DXY": {
+     "basis": "close",
+     "change": 0.24503062628375982,
+     "name": "Dollar index (DXY)",
+     "prev": 106.110001,
+     "prev_date": "2026-12-22",
+     "value": 106.370003,
+     "yield": false
+    },
+    "US2Y": {
+     "basis": "close",
+     "change": 2.200000000000024,
+     "name": "US 2Y",
+     "prev": 4.843,
+     "prev_date": "2026-12-22",
+     "value": 4.865,
+     "yield": true
+    }
+   },
    "scale": null,
    "short": "PCE",
    "source": "TradingView economic calendar",
